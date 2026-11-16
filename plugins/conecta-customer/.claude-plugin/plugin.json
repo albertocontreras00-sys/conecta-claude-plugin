@@ -1,13 +1,18 @@
 {
   "name": "conecta-customer",
+  "displayName": "Conecta",
   "version": "0.1.9",
   "description": "Use your Conecta customer workspace for contacts, tasks, appointments, messages, billing, workflows, email and SMS blasts, and AWS website management.",
   "author": {
     "name": "Hola Conecta Inc"
   },
   "homepage": "https://holaconecta.com/customer-claude-connection",
+  "repository": "https://github.com/albertocontreras00-sys/conecta-claude-plugin",
+  "documentationUrl": "https://holaconecta.com/customer-claude-connection",
+  "supportUrl": "https://holaconecta.com/contact_us",
   "license": "MIT",
   "privacyPolicyUrl": "https://holaconecta.com/privacy-policy",
+  "termsOfServiceUrl": "https://holaconecta.com/terms-of-service",
   "icon": "./assets/conecta.png",
   "mcpServers": {
     "conecta-customer": {
