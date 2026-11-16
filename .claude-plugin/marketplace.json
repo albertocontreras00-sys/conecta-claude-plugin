@@ -1,0 +1,19 @@
+{
+  "name": "conecta",
+  "owner": {
+    "name": "Hola Conecta Inc",
+    "url": "https://holaconecta.com"
+  },
+  "metadata": {
+    "description": "Official Hola Conecta plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "conecta-customer",
+      "source": "./plugins/conecta-customer",
+      "description": "Use your Conecta customer workspace for contacts, tasks, appointments, messages, billing, workflows, email and SMS blasts, and AWS website management.",
+      "version": "0.1.9",
+      "category": "productivity"
+    }
+  ]
+}
