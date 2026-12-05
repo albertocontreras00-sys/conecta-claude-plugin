@@ -1,5 +1,5 @@
 ---
-name: conecta-customer
+name: conecta
 description: Use the customer's authorized Conecta account for contacts, tasks, appointments, messages, document-request status, billing records, supported workflows, and organization AWS websites.
 ---
 

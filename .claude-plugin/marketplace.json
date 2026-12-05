@@ -12,7 +12,7 @@
       "name": "conecta-customer",
       "source": "./plugins/conecta-customer",
       "description": "Use your Conecta customer workspace for contacts, tasks, appointments, messages, billing, workflows, email and SMS blasts, and AWS website management.",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "category": "productivity"
     }
   ]

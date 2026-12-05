@@ -1,7 +1,7 @@
 {
   "name": "conecta-customer",
-  "displayName": "Hola Conecta",
-  "version": "0.1.9",
+  "displayName": "Conecta",
+  "version": "0.1.10",
   "description": "Use your Conecta customer workspace for contacts, tasks, appointments, messages, billing, workflows, email and SMS blasts, and AWS website management.",
   "author": {
     "name": "Hola Conecta Inc"
