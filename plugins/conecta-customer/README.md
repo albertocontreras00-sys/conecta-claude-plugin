@@ -1,4 +1,4 @@
-# Conecta
+# conecta-customer
 
 Connects Claude Code to Conecta through `https://proxy.holaconecta.com/mcp/conecta`. You sign in with your existing Conecta account (OAuth), and the tools follow that account's organization and permissions.
 
